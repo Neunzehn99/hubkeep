@@ -1,0 +1,15 @@
+{
+  "ports": [
+    { "port": 1, "fans": 3, "speed": 50 },
+    { "port": 2, "fans": 3, "speed": 50 },
+    { "port": 3, "fans": 3, "speed": 50 },
+    { "port": 4, "fans": 3, "speed": "sync" }
+  ],
+  "lighting": {
+    "effect": "Static",
+    "colors": [ "#FFFFFF" ],
+    "speed": 2,
+    "brightness": 4,
+    "direction": "right"
+  }
+}

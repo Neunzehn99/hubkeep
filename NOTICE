@@ -1,0 +1,25 @@
+HubKeep
+Copyright (C) 2026 Neunzehn99
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. It is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License in LICENSE for details.
+
+Third-party notice
+
+The UNI HUB SL-INF USB HID protocol (report ID, fan count, RPM sync, fixed
+speed, RPM and firmware queries, lighting colour, effect and commit commands,
+effect numbers) is derived from lian-li-linux by sgtaziz,
+https://github.com/sgtaziz/lian-li-linux (MIT License), and cross-checked
+against uni-sync by EightB1ts, https://github.com/EightB1ts/uni-sync
+(MIT License). HubKeep is written from scratch; no source code from those
+projects is included.
+
+Trademarks
+
+HubKeep is not affiliated with or endorsed by Lian Li Industrial Co., Ltd. or
+ENE Technology. Product names are trademarks of their respective owners and are
+used only to describe compatibility.
